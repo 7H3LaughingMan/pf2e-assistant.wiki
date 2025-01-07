@@ -1,5 +1,3 @@
-# Implemented Automations
-
 ## Attacks
 
 - Critical Specialization
