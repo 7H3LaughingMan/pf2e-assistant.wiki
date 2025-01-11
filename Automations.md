@@ -89,6 +89,3 @@ Effects are applied to whoever you are targeting, and if you aren't targeting an
 
 - Auto Self-Applied Effects
   - This will be disabled if PF2e Toolbelt has this feature enabled as well.
-- Dice So Nice!
-  - Once the 3D dice are done rolling it will process the chat message.
-  - Automations are triggered on whoever rolled, so if they disable Dice So Nice! then it's possible for the automations to start while everyone else is seeing the dice roll.
