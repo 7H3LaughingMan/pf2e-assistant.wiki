@@ -34,28 +34,51 @@ Note: Most automations require a target since they either depend on the result o
 
 Effects are applied to whoever you are targeting, and if you aren't targeting anyone then they are applied to whoever used them.
 
+- Antidote
+- Antiplague
+- Assassin Vine Wine
 - Bestial Mutagen
+- Blood Booster
+- Bomber's Eye Elixir
+- Bravo's Brew
 - Cheetah's Elixir
 - Choker-Arm Mutagen
+- Chromatic Jellyfish Oil
 - Cognitive Mutagen
+- Darkvision Elixir
 - Deadweight Mutagen
 - Drakeheart Mutagen
 - Eagle Eye Elixir
+- Egg Cream Fizz
+- Elixir of Life
 - Energy Mutagen
+- Fury Cocktail
+- Gecko Potion
+- Insight Coffee
 - Juggernaut Mutagen
+- Merciful Balm
+- Mistform Elixir
 - Numbing Tonic
+- Potency Crystal
+- Potion of Emergency Escape
+- Predator's Claw
 - Prey Mutagen
 - Quicksilver Mutagen
 - Sanguine Mutagen
+- Sea Touch Elixir
 - Serene Mutagen
+- Shielding Salve
+- Shining Ammunition
 - Silvertongue Mutagen
 - Skeptic's Elixir
+- Soothing Toddy
+- Soothing Tonic
+- Spiderfoot Brew
+- Stone Body Mutagen
+- Stone Fist Elixir
 - Theatrical Mutagen
+- Viperous Elixir
 - War Blood Mutagen
-- Mistform Elixir
-- Elixir of Life
-- Antidote
-- Antiplague
 
 ## Feats
 
